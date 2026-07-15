@@ -52,7 +52,7 @@ To run this converter on your machine, make sure you have Java runtime installed
 
 2. **Choose a suitable IDE to run Java programs**
 
-   To write and run your Java code, you will need an IDE. Here are a options:
+   To write and run your Java code, you will need an IDE. Here are some options:
 
    * **[Microsoft Visual Studio Code](https://code.visualstudio.com/download)** 
    * **[IntelliJ IDEA](https://www.jetbrains.com/idea/download/)** 
